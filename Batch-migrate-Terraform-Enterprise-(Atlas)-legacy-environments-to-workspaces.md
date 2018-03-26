@@ -1,5 +1,9 @@
 Terraform Enterprise is deprecating legacy (Atlas) environments. The new Workspaces API provides a way to migrate the legacy environments settings to a new workspace when it is created. The CLI tool provides the `import-legacy-environment` option to set the value of the legacy environment to import when creating the environment. This will walk through using the CLI tool, a little bash script, and a file with legacy environments, to automatically migrate a batch of legacy environments.
 
+## Prerequisites
+
+This guide requires the [Terraform Enterprise Client CLI](https://github.com/skierkowski/terraform-enterprise-client#command-line-tool) included in this repo.
+
 ## Step 1: Identify OAuth Token ID
 
 When creating a new workspace you may want to associate it with a VCS repo. This is completely optional, as you may [push configurations via the API](https://www.terraform.io/docs/enterprise/workspaces/run-api.html) instead of using the VCS connection. If you do not plan on using the VCS connection skip ahead to step #3.
