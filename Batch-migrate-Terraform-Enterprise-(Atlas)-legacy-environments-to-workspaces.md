@@ -1,5 +1,3 @@
-# Batch migrate Terraform Enterprise (Atlas) legacy environments to workspaces
-
 Terraform Enterprise is deprecating legacy (Atlas) environments. The new Workspaces API provides a way to migrate the legacy environments settings to a new workspace when it is created. The CLI tool provides the `import-legacy-environment` option to set the value of the legacy environment to import when creating the environment. This will walk through using the CLI tool, a little bash script, and a file with legacy environments, to automatically migrate a batch of legacy environments.
 
 ## Step 1: Identify OAuth Token ID
