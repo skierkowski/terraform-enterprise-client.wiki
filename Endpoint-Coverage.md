@@ -2,7 +2,7 @@ A prioritized list of endpoints to support.
 
 # 1: Runtime
 - [x] https://www.terraform.io/docs/enterprise/api/configuration-versions.html
-- [ ] https://www.terraform.io/docs/enterprise/api/policy-checks.html
+- [x] https://www.terraform.io/docs/enterprise/api/policy-checks.html
 - [x] https://www.terraform.io/docs/enterprise/api/run.html
 - [x] https://www.terraform.io/docs/enterprise/api/variables.html
 
